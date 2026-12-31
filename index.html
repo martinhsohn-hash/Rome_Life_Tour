@@ -66,7 +66,7 @@ h2{font-size:19px;line-height:1.3;margin:0}
 #lg{display:flex;flex-wrap:wrap;gap:2px 14px;font-size:14px;color:var(--mut)}#lg i{display:inline-block;width:24px;height:11px;vertical-align:-1px}
 
 /* 첫 화면과 메뉴 */
-h1 button{display:inline-flex;align-items:center;gap:9px;border:0;background:var(--plus);color:#1b1a27;border-radius:14px;min-height:48px;padding:4px 18px 8px 13px;font-size:24px;font-weight:700;line-height:1.1;box-shadow:inset 0 -4px 0 #0003,inset 0 1px 0 #fff8;transition:transform .1s}h1 svg{width:25px;height:25px;flex:none;fill:none;stroke:currentColor;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round}@media(hover:hover){h1 button:hover{filter:brightness(1.07)}}h1 button:active{transform:translateY(2px);box-shadow:inset 0 -2px 0 #0003}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+h1{display:flex;gap:8px}h1 button,h1 .eu{display:inline-flex;align-items:center;gap:9px;border:0;background:var(--plus);color:#1b1a27;border-radius:14px;min-height:48px;padding:4px 18px 8px;font-size:24px;font-weight:700;line-height:1.1;box-shadow:inset 0 -4px 0 #0003,inset 0 1px 0 #fff8;transition:transform .1s}h1 svg{width:25px;height:25px;flex:none;fill:none;stroke:currentColor;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round}@media(hover:hover){h1 button:hover,h1 .eu:hover{filter:brightness(1.07)}}h1 button:active,h1 .eu:active{transform:translateY(2px);box-shadow:inset 0 -2px 0 #0003}h1 .eu{background:var(--minus);color:#fff;text-decoration:none;font-size:18px;gap:7px;padding:4px 15px 8px 12px;box-shadow:inset 0 -4px 0 #0006,inset 0 1px 0 #fff3}h1 .eu svg{width:23px;height:23px}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 #nav{display:flex;gap:4px;background:var(--soft);border-radius:24px;padding:4px}#nav button{border:0;background:none;border-radius:20px;min-height:44px;padding:4px 18px;font-weight:500;white-space:nowrap}
 #home{padding-block:clamp(8px,3vh,36px) 48px}#home>div{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px;min-height:min(560px,calc(100dvh - 180px))}
 .dr{grid-column:span 2;border:0;border-radius:20px;padding:20px;display:grid;place-items:center;text-align:center;font-weight:700;font-size:clamp(24px,2.4vw,34px);line-height:1.3;word-break:keep-all;cursor:pointer;transition:transform .15s}.dr:nth-child(n+4){grid-column:span 3}@media(hover:hover){.dr:hover{transform:translateY(-4px);box-shadow:0 14px 30px #0003}}
@@ -139,7 +139,7 @@ h1 button{display:inline-flex;align-items:center;gap:9px;border:0;background:var
  #nt .in{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:560px){
- header .in{padding-block:10px 6px;gap:2px}h1 button{font-size:20px;min-height:44px;padding:3px 15px 7px 11px;gap:7px}h1 svg{width:22px;height:22px}header p{font-size:14px;line-height:1.4;flex-basis:100%}header p span{display:none}
+ header .in{padding-block:10px 6px;gap:2px}h1 button,h1 .eu{font-size:20px;min-height:44px;padding:3px 14px 7px}h1 .eu{font-size:16px;padding:3px 13px 7px 10px}h1 svg{width:22px;height:22px}header p{font-size:14px;line-height:1.4;flex-basis:100%}header p span{display:none}
  .pr{gap:6px;padding-bottom:8px}.pr button{min-height:34px;padding:2px 12px;font-size:14px}.pr select{min-height:34px;padding:2px 8px}
  .tabs button{min-height:32px;padding:2px 8px;font-size:14px}
  .b{min-height:32px;padding:3px 9px 6px 7px;font-size:13px;border-radius:8px}
@@ -170,7 +170,7 @@ h1 button{display:inline-flex;align-items:center;gap:9px;border:0;background:var
 </style>
 </head>
 <body>
-<header><div class="in"><h1><button data-go="home" title="첫 화면으로"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.500V20h4.500v-5.500h4V20h4.500V9.500"/></svg><span id="sn">Rome</span><span class="vh">, 첫 화면으로</span></button></h1><nav id="nav" aria-label="할 일"><button data-go="find">숙소 찾기</button><button data-go="plan">여행 계획</button><button data-go="live">살 곳 찾기</button><button data-go="buy">집 사기</button><button data-go="theme">테마여행</button></nav><p id="hp"></p></div></header>
+<header><div class="in"><h1><a class="eu" href="https://martinhsohn-hash.github.io/Europe_tour/" title="도시를 고르는 Europe 첫 페이지로"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.500V20h4.500v-5.500h4V20h4.500V9.500"/></svg>Europe<span class="vh">, 도시 고르는 첫 페이지로</span></a><button data-go="home" title="이 도시의 첫 화면으로"><span id="sn">Rome</span><span class="vh">, 첫 화면으로</span></button></h1><nav id="nav" aria-label="할 일"><button data-go="find">숙소 찾기</button><button data-go="plan">여행 계획</button><button data-go="live">살 곳 찾기</button><button data-go="buy">집 사기</button><button data-go="theme">테마여행</button></nav><p id="hp"></p></div></header>
 <section class="in" id="home"><div>
 <button class="dr y" data-go="find">숙소를 찾으세요?</button><button class="dr k" data-go="plan">여행 계획을 만들고 싶으세요?</button><button class="dr g" data-go="live">로마에서 사실 곳을 찾으세요?</button><button class="dr v" data-go="buy">로마에서 집을 사고 싶으세요?</button><button class="dr t" data-go="theme">테마여행을 하고 싶으세요?</button>
 </div></section>
