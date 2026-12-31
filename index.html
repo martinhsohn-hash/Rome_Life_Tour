@@ -68,7 +68,7 @@ h2{font-size:19px;line-height:1.3;margin:0}
 h1 button{all:unset;cursor:pointer}h1 button:focus-visible{outline:3px solid var(--pin);outline-offset:4px}
 #nav{display:flex;gap:4px;background:var(--soft);border-radius:24px;padding:4px}#nav button{border:0;background:none;border-radius:20px;min-height:44px;padding:4px 18px;font-weight:500;white-space:nowrap}
 #home{padding-block:clamp(8px,3vh,36px) 48px}#home>div{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px;min-height:min(560px,calc(100dvh - 180px))}
-.dr{grid-column:span 2;border:0;border-radius:20px;padding:20px;display:grid;place-items:center;text-align:center;font-weight:700;font-size:clamp(26px,3vw,40px);line-height:1.2;word-break:keep-all;cursor:pointer;transition:transform .15s}.dr:nth-child(n+4){grid-column:span 3}@media(hover:hover){.dr:hover{transform:translateY(-4px);box-shadow:0 14px 30px #0003}}
+.dr{grid-column:span 2;border:0;border-radius:20px;padding:20px;display:grid;place-items:center;text-align:center;font-weight:700;font-size:clamp(24px,2.4vw,34px);line-height:1.3;word-break:keep-all;cursor:pointer;transition:transform .15s}.dr:nth-child(n+4){grid-column:span 3}@media(hover:hover){.dr:hover{transform:translateY(-4px);box-shadow:0 14px 30px #0003}}
 .dr.y{background:var(--plus);color:#1b1a27}.dr.k{background:var(--minus);color:#fff}.dr.v{background:#6a3cc9;color:#fff}.dr.g{background:#0b7448;color:#fff}.dr.t{background:#c02a63;color:#fff}
 /* 여행 계획 */
 #hb{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding-bottom:12px;position:relative}
@@ -140,7 +140,7 @@ h1 button{all:unset;cursor:pointer}h1 button:focus-visible{outline:3px solid var
  .c .k,.c .x{min-width:32px;min-height:28px;font-size:13px;border-radius:6px}#t0 .x,#t1 .x{display:none}.c select{min-height:30px}
  .em{font-size:14px;line-height:1.4}.tl p{flex-basis:100%}.tl .bt{min-height:36px;padding:3px 13px;font-size:14px}
 }
-@media(max-width:700px){#home{padding-block:4px 12px}#home>div{grid-template-columns:minmax(0,1fr);grid-auto-rows:1fr;gap:10px;min-height:calc(100dvh - var(--hh,64px) - 16px)}.dr,.dr:nth-child(n+4){grid-column:auto;padding:12px 18px;border-radius:16px;font-size:26px}
+@media(max-width:700px){#home{padding-block:4px 12px}#home>div{grid-template-columns:minmax(0,1fr);grid-auto-rows:1fr;gap:10px;min-height:calc(100dvh - var(--hh,64px) - 16px)}.dr,.dr:nth-child(n+4){grid-column:auto;padding:12px 18px;border-radius:16px;font-size:22px}
  #nav{width:100%}#nav button{flex:1 1 auto;min-height:38px;padding:2px 3px;font-size:13.5px;letter-spacing:-.02em}#hq{flex:1 1 200px}#pick{min-height:44px}}
 @media(max-width:999px){#pd{grid-template-columns:minmax(0,1fr);overflow:visible;padding:0}#hr{top:52px}#bl2 .pc{width:auto}}
 @media(max-width:560px){.pc .ic{width:17px;height:17px}.b.pc{gap:6px}.ls{gap:3px}.ls .bd{min-width:19px;height:19px;font-size:11px;padding:0 3px}}
@@ -164,7 +164,7 @@ h1 button{all:unset;cursor:pointer}h1 button:focus-visible{outline:3px solid var
 <body>
 <header><div class="in"><h1><button data-go="home" aria-label="Life and Travel in Rome, 첫 화면으로">Life and Travel in Rome</button></h1><nav id="nav" aria-label="할 일"><button data-go="find">숙소 찾기</button><button data-go="plan">여행 계획</button><button data-go="live">살 곳 찾기</button><button data-go="buy">집 사기</button><button data-go="theme">테마여행</button></nav><p id="hp"></p></div></header>
 <section class="in" id="home"><div>
-<button class="dr y" data-go="find">숙소 찾기</button><button class="dr k" data-go="plan">여행 계획</button><button class="dr g" data-go="live">살 곳 찾기</button><button class="dr v" data-go="buy">집 사기</button><button class="dr t" data-go="theme">테마여행</button>
+<button class="dr y" data-go="find">숙소를 찾으세요?</button><button class="dr k" data-go="plan">숙소를 이미 정하셨나요?</button><button class="dr g" data-go="live">로마에서 사실 곳을 찾으세요?</button><button class="dr v" data-go="buy">로마에서 집을 사고 싶으세요?</button><button class="dr t" data-go="theme">테마여행을 하고 싶으세요?</button>
 </div></section>
 <div class="in" id="find" hidden>
 <div class="pr" id="ps" role="group" aria-label="예시 조합"></div>
@@ -263,7 +263,7 @@ const pe1=x=>(x>0?'+':x<0?'−':'')+Math.abs(x).toFixed(1)+'%',won=x=>Math.round
 B.forEach(b=>{const r=b.d==null&&D.rf[b.k];if(!r)return;b.ref=r;b.f=x=>`${x.toFixed(1)}건, 평균의 ${(x/r).toFixed(1)}배`;b.h+=`. 로마시 평균은 ${r.toFixed(1)}건`;b.o=[['r1','로마시 평균 이하'],['r1.5','평균의 1.5배 이하'],['r2','평균의 2배 이하'],['r3','평균의 3배 이하']];b.od=1});
 const risk=r=>r<=1?35+15*r:Math.min(100,50+25*Math.log2(r));
 const BK=Object.fromEntries(B.map(b=>[b.k,b]));
-const TB0=[['전철',b=>b.g=='move'],['생활',b=>b.g=='life'&&!b.nf],['소음·비용',b=>(b.g=='safe'||b.g=='cost')&&!b.nf&&b.k!='acc'],['환경',b=>b.g=='env'&&!b.nf],['명소',b=>b.dg=='s'],['박물관',b=>b.dg=='m'],['거리·공원',b=>b.dg=='a'],['근교',b=>b.dg=='n'||b.dg=='o'],['한국 방송',b=>TV[b.k]],['외국 영화',b=>FM[b.k]],['공항·역',b=>b.dg=='t']];
+const TB0=[['전철',b=>b.g=='move'],['생활',b=>b.g=='life'&&!b.nf],['소음·비용',b=>(b.g=='safe'||b.g=='cost')&&!b.nf&&b.k!='acc'],['환경',b=>b.g=='env'&&!b.nf],['명소',b=>b.dg=='s'],['박물관',b=>b.dg=='m'],['거리·공원',b=>b.dg=='a'],['근교',b=>'nov'.includes(b.dg||'-')],['공항·역',b=>b.dg=='t']];
 // 예시 [블록, 칸(0 더하기,1 빼기,2 꼭), 비중 또는 기준]
 const PS0=[['처음 가는 로마',[['col',0,3],['tre',0,2],['vat',0,2],['st',0,2],['food',0,1],['noi',1,1]]],['조용히 쉬기',[['gr',0,2],['vbo',0,2],['st',0,2],['noi',1,3],['bar',1,3]]],['알뜰하게',[['col',0,2],['st',0,3],['sup',0,2],['pr',1,3],['pr',2,'160']]],['맛집과 카페',[['food',0,3],['bar',0,2],['gel',0,2],['tra',0,1],['noi',1,1]]],['환승 없이 관광',[['dir',0,3],['st',0,2],['col',0,1],['pet',0,1],['noi',1,1]]],['한달살기',[['sup',0,3],['st',0,2],['bak',0,1],['pha',0,1],['gr',0,1],['noi',1,2],['pr',1,3]]]];
 const pick=o=>Object.entries(o).map(([n,s])=>{const L=s.split(' ');return[n,b=>L.includes(b.k)]}),LF='sup bak bar gel pha doc spo food cul',SCH='isk isn sco',SE='noi acc';
@@ -525,7 +525,7 @@ function vinfo(k,i){const v=VI[k];if(!v)return'';const D1=i<0?null:day(i),o=chk(
  const cl=[wkd(v).replace(/ 휴[관무]/,'요일'),(v.x||[]).map(x=>x.split('-').map(Number).join('/')).join(', ')].filter(Boolean).join(', ');
  return`<div class="vi" tabindex="0" role="region" aria-label="관람 안내">${D1?`<b>${i+1}일차 ${D1.t}</b>`:''}${wbox(o)}${A}${v.b==2?'<p class="wn">미리 예약하지 않으면 들어갈 수 없습니다</p>':''}<dl>${cl?`<dt>쉬는 날</dt><dd>${cl}${v.a?`<br>${v.a}`:''}</dd>`:''}${v.b<2&&v.b?'<dt>예약</dt><dd>권장</dd>':''}${v.L.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl><p>${v.u?`<a target="_blank" rel="noopener noreferrer" href="${v.u}">공식 사이트</a>${v.u2?`, <a target="_blank" rel="noopener noreferrer" href="${v.u2[1]}">${v.u2[0]}</a>`:''}. `:''}2026년 12월 31일 확인. 유럽 밖에서 온 방문객 요금이며 바뀔 수 있습니다.</p></div>`}
 // 화면 목록: 종류별 명소, 옆에 환승 없이 타는 노선
-const CT=[['명소',d=>d[2]=='s'],['박물관',d=>d[2]=='m'],['거리·공원',d=>d[2]=='a'],['근교',d=>d[2]=='n'||d[2]=='o'],['한국 방송',d=>TV[d[0]]],['외국 영화',d=>FM[d[0]]],['공항·역',d=>d[2]=='t']];
+const CT=[['명소',d=>d[2]=='s'],['박물관',d=>d[2]=='m'],['거리·공원',d=>d[2]=='a'],['근교',d=>'nov'.includes(d[2])],['공항·역',d=>d[2]=='t']];
 const cats=()=>{const u=B0();return CT.map(([n,t])=>({n,k:D.d.map((d,i)=>i).filter(i=>t(D.d[i])).sort((a,b)=>u?Math.abs(u.tt[a])-Math.abs(u.tt[b]):0)}))};
 const dirL=(k,u)=>u?u.tt[k]<0?[]:(u.dl[k]||[]).slice().sort((a,b)=>wk(u,a)-wk(u,b)):GL.filter(i=>D.ln[i][3].includes(k));
 const chip=(k,u,sc)=>{const id=D.d[k][0],y=dayOf(id),L=dirL(k,u),ft=u&&u.tt[k]<0,bt=P.v&&u?bk(null,id):0;return`<button class="b spot pc${y<0?'':' on'}" data-b="${id}" data-m="${id}">${ico(id)}<span>${E(D.d[k][1])} <small>${y<0?'':`${y+1}일차 `}${bt?`자전거 ${bt}분`:u?(ft?'걸어서 ':P.v?'전철·버스 ':'')+mi(Math.max(1,Math.abs(u.tt[k]))):''}</small>${sc?`<small class="vt">${E(sc)}</small>`:''}${VI[id]?`<small class="vt">${tag(id)}</small>`:''}</span><span class="ls${!P.v&&L.slice(0,4).reduce((s,l)=>s+String(D.ln[l].n||D.ln[l][0]).length,0)>3?' lw':''}">${P.v?'':L.length?L.slice(0,4).map(bdg).join(''):u&&!ft?'<small>갈아탐</small>':''}</span></button>`};
